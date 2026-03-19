@@ -1,0 +1,4 @@
+"Estoy utilizando node --experimental-vm-modules porque mi proyecto trabaja 
+con import y export (ES Modules). Jest por defecto funciona con require, 
+así que necesito este comando para que pueda ejecutar correctamente las 
+pruebas con la configuración actual del proyecto."
